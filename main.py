@@ -11,7 +11,7 @@ def E(B,W,K,y,q):
  m=o=B|W;np=bc(o);s=v=ad=0
  while m:
   x=bc((m&-m)-1);m&=m-1;b=B>>x&1;g=2*b-1;k=K>>x&1;r=x>>2;v+=g*100*(1+k);a=(g*r+4-7*b)*(k<1);mb=bc((MB[x]*(b|k)|MW[x]*(k|1-b))&~o);en=(W,B)[b^1];sp=(MB,MW)[b][x]&(o^en)>0
-  s+=g*((KP[x]*(100+232*(np<9))//100if k else P[x^31*(1-b)])+mb*(7-6*k)+5*sp*(k<1)-6*(a>1)*(2*sp-1)+(13*sum(~(l:=J[x][d])and en>>(u:=S[x][d])&1 and o>>l&1<1 for d in(range(2-2*b,4-2*b),range(4))[k])if b!=y else 0))
+  s+=g*((KP[x]*(100+232*(np<9))//100 if k else P[x^31*(1-b)])+mb*(7-6*k)+5*sp*(k<1)-6*(a>1)*(2*sp-1)+(13*sum(~(l:=J[x][d])and en>>(u:=S[x][d])&1 and o>>l&1<1 for d in(range(2-2*b,4-2*b),range(4))[k])if b!=y else 0))
   if k<1 and a>=0:
    while en:
     t=bc((en&-en)-1);en&=en-1;dr=(t//4-r)*g
